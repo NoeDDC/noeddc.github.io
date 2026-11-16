@@ -22,10 +22,10 @@ Seulement `gh` ou la clé SSH pour pousser : voir [docs/ACCES.md](docs/ACCES.md)
 - Dépôt à part : `oratime-site` est servi sous un sous-chemin, or app-ads.txt doit être à la racine.
 - La page des jeux est une copie générée ailleurs (STUDIO-JEUX) : on ne l'édite pas ici, sinon la prochaine régénération écrase la retouche.
 
-## État au 2026-11-12
+## État au 2026-11-16
 Fait et vérifié :
 - `outils/verifier.sh` lancé le 2026-11-12 : 6 OK, 0 attention : `app-ads.txt` en ligne identique au fichier, `/jeux/` et les mentions légales liées répondent 200, `jeux/` identique à la source STUDIO-JEUX.
-- Page des jeux : 5 liens App Store, 4 liens Google Play (Chut Chut ajouté le 2026-11-10 ; Tchou Tchou n'a pas de lien Play).
+- Page des jeux : 5 liens App Store, 5 liens Google Play (Chut Chut ajouté le 2026-11-10, Tchou Tchou le 2026-11-16).
 
 Pas vérifié :
 - Si AdMob a reconnu `app-ads.txt` (compte AdMob de Noé).
@@ -36,7 +36,6 @@ Pas fait :
 
 ## Prochaines étapes
 1. Déclarer une URL marketing `https://noeddc.github.io` sur chaque jeu à sa prochaine version, pour qu'AdMob trouve le fichier (avec la publication du jeu, accord de Noé).
-2. Quand Tchou Tchou sort sur Android : régénérer la page dans STUDIO-JEUX, recopier `jeux/`, pousser.
 
 ## Pièges
 - Ce dépôt est public : aucun secret.
