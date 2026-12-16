@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cinq petits jeux</title>
-<meta name="description" content="Pouf Pouf, Chut Chut, Tchou Tchou, Glou Glou et Plop Plop.">
+<title>Six petits jeux</title>
+<meta name="description" content="Toc Toc, Pouf Pouf, Chut Chut, Tchou Tchou, Glou Glou et Plop Plop.">
 <style>
 :root { --fond: #f4f6f9; --carte: #fff; --texte: #17212e; --doux: #5a6472; --bleu: #1f3a5f; --bouton: #1a5fb4; }
 @media (prefers-color-scheme: dark) { :root { --fond: #10161e; --carte: #1b2430; --texte: #eef2f6; --doux: #a7b2c0; --bleu: #cfe0f5; --bouton: #4f94e8; } }
@@ -28,9 +28,17 @@ footer a { color: inherit; }
 </head>
 <body>
 <main>
-  <h1>Cinq petits jeux</h1>
+  <h1>Six petits jeux</h1>
   <p class="chapeau">À toi de choisir.</p>
   <ul>
+    <li class="jeu" data-jeu="toc">
+      <img src="icones/toc.jpg" alt="" width="72" height="72">
+      <div class="texte">
+        <h2>Toc Toc</h2>
+        <p>Ouvre une porte par an, vis toute une vie.</p>
+        <div class="boutons"><a class="bouton" data-code="toc" data-id="6844064508" href="https://apps.apple.com/fr/app/id6844064508">App Store</a><a class="bouton second" href="https://play.google.com/store/apps/details?id=app.orapace.toctoc">Google Play</a></div>
+      </div>
+    </li>
     <li class="jeu" data-jeu="pouf">
       <img src="icones/pouf.jpg" alt="" width="72" height="72">
       <div class="texte">
@@ -76,7 +84,7 @@ footer a { color: inherit; }
 </main>
 <script>
 // Sans suivi ni cookie. ?s=ig, ?s=tt ou rien (publications gratuites) choisit le lien de campagne Apple.
-// ?j=pouf ne montre qu'un jeu : une annonce ne doit pas offrir les quatre autres, sinon la comparaison tombe.
+// ?j=pouf ne montre qu'un jeu : une annonce ne doit pas offrir les autres, sinon la comparaison tombe.
 const PT = "129416495";
 const options = new URLSearchParams(location.search);
 const source = options.get("s");
