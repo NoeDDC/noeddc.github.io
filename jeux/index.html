@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Six petits jeux</title>
-<meta name="description" content="Toc Toc, Pouf Pouf, Chut Chut, Tchou Tchou, Glou Glou et Plop Plop.">
+<title>Six petits jeux et ORAPLAN</title>
+<meta name="description" content="ORAPLAN, Toc Toc, Pouf Pouf, Chut Chut, Tchou Tchou, Glou Glou et Plop Plop.">
 <style>
 :root { --fond: #f4f6f9; --carte: #fff; --texte: #17212e; --doux: #5a6472; --bleu: #1f3a5f; --bouton: #1a5fb4; }
 @media (prefers-color-scheme: dark) { :root { --fond: #10161e; --carte: #1b2430; --texte: #eef2f6; --doux: #a7b2c0; --bleu: #cfe0f5; --bouton: #4f94e8; } }
@@ -28,9 +28,17 @@ footer a { color: inherit; }
 </head>
 <body>
 <main>
-  <h1>Six petits jeux</h1>
+  <h1>Six jeux et une app</h1>
   <p class="chapeau">À toi de choisir.</p>
   <ul>
+    <li class="jeu" data-jeu="oraplan">
+      <img src="icones/oraplan.jpg" alt="" width="72" height="72">
+      <div class="texte">
+        <h2>ORAPLAN</h2>
+        <p>Qui mange, qui dort, où : toute la famille le voit.</p>
+        <div class="boutons"><a class="bouton" data-code="oraplan" data-id="6819224874" href="https://apps.apple.com/fr/app/id6819224874">App Store</a></div>
+      </div>
+    </li>
     <li class="jeu" data-jeu="toc">
       <img src="icones/toc.jpg" alt="" width="72" height="72">
       <div class="texte">
@@ -80,7 +88,7 @@ footer a { color: inherit; }
       </div>
     </li>
   </ul>
-  <footer>Téléchargement gratuit, avec publicités et achats intégrés. <a href="https://noeddc.github.io/oratime-site/mentions-legales.html">Mentions légales</a></footer>
+  <footer>Téléchargement gratuit. Jeux avec publicités et achats intégrés ; ORAPLAN avec abonnement après l'essai. <a href="https://noeddc.github.io/oratime-site/mentions-legales.html">Mentions légales</a></footer>
 </main>
 <script>
 // Sans suivi ni cookie. ?s=ig, ?s=tt ou rien (publications gratuites) choisit le lien de campagne Apple.
